@@ -1,4 +1,4 @@
-# Quizorus
+# Project Name: Quizorus
 ![quizorus logo](http://www.clker.com/cliparts/5/M/P/b/a/D/green-dinosaur-cartoon-md.png)
 
 # Index
