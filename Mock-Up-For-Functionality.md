@@ -1,0 +1,1 @@
+![Quizorus Mock Up](https://github.com/CihangirOzmus/swe573-quizorus-web-api/blob/master/images/quizorus-mockup.png)
