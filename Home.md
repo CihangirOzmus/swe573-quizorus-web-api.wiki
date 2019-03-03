@@ -9,4 +9,4 @@
 1. [Project Requirements](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/05.-Project-Requirements)
 1. [HTTP Request Methods](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/06.-HTTP-Request-Methods)
 1. [Mock Up for Functionality](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/07.-Mock-Up-For-Functionality)
-1.  [Lessons Learned](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/07.-Mock-Up-For-Functionality)
+1.  [Lessons Learned](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/99.-Lessons-Learned)
