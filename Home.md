@@ -7,6 +7,6 @@
 1. [Research: Wikidata Api](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/03.-Research:-Wikidata-API)
 1. [Project Description](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/04.-Project-Description)
 1. [Project Requirements](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/05.-Project-Requirements)
-1. [HTTP Request Methods](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/06.-HTTP-Request-Methods)
+1. [REST](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/06.-HTTP-Request-Methods)
 1. [Mock Up for Functionality](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/07.-Mock-Up-For-Functionality)
 1.  [Lessons Learned](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/99.-Lessons-Learned)
