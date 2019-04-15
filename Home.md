@@ -10,3 +10,6 @@
 1. [REST](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/06.-HTTP-Request-Methods)
 1. [Mock Up for Functionality](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/07.-Mock-Up-For-Functionality)
 1.  [Lessons Learned](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/99.-Lessons-Learned)
+1.  [Overview of The Security Mechanism](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/12.-Overview-of-the-security-mechanism)
+
+
