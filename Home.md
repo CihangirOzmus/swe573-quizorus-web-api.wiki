@@ -10,6 +10,7 @@
 1. [REST](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/06.-HTTP-Request-Methods)
 1. [Mock Up for Functionality](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/07.-Mock-Up-For-Functionality)
 1. [ER Diagrams](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/08.-ER-Diagrams)
+1. [Class Diagrams](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/09.Class-Diagrams)
 
 
 
