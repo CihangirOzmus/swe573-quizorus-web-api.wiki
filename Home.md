@@ -11,9 +11,7 @@
 1. [Mock Up for Functionality](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/07.-Mock-Up-For-Functionality)
 1. [ER Diagrams](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/08.-ER-Diagrams)
 1. [Class Diagrams](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/09.Class-Diagrams)
-
-
-
+1. [Project Plan](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/11.-Project-Plan)
 1.  [Overview of The Security Mechanism](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/12.-Overview-of-the-security-mechanism)
 1.  [Lessons Learned](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/99.-Lessons-Learned)
 
