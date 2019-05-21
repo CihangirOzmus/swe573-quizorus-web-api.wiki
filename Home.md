@@ -12,7 +12,7 @@
 1. [ER Diagram](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/08.-ER-Diagram)
 1. [Class Diagrams](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/09.Class-Diagrams)
 1. [Development Plan](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/10.-Development-Plan)
-1.  [Overview of The Security Mechanism](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/11.-Overview-of-The-Security-Mechanism)
+1.  [Overview of Security Mechanism](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/11.-Overview-of-Security-Mechanism)
 1.  [Postman - How to Use JWT Token](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/12.-Postman---How-to-Use-JWT-Token)
 1.  [Lessons Learned](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/99.-Lessons-Learned)
 
