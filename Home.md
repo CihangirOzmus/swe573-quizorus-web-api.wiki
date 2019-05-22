@@ -15,6 +15,6 @@
 1. [Overview of Security Mechanism](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/11.-Overview-of-Security-Mechanism)
 1.  [How To Use Postman with JWT Token](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/12.-How-To-Use-Postman-with-JWT-Token)
 1. [How to Start Project Locally](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/13.-How-to-Start-Project-Locally)
-1.[How to Deploy Project](https://github.com/CihangirOzmus/swe573-quizorus-web-api)
+1.  [How to Deploy Project](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/99.-Lessons-Learned)
 1.  [Lessons Learned](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/99.-Lessons-Learned)
 
