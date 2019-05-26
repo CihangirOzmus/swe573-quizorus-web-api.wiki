@@ -16,5 +16,5 @@
 1.  [How To Use Postman with JWT Token](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/12.-How-To-Use-Postman-with-JWT-Token)
 1. [How to Start Project in a Local Machine](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/13.-How-to-Start-Project-in-a-Local-Machine)
 1.  [How to Deploy Project](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/99.-Lessons-Learned)
-1. [User Manual](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/15.-User-Manual)
+1. [User Manual](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/16.-User-Manual)
 1.  [Lessons Learned](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/99.-Lessons-Learned)
