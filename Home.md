@@ -11,7 +11,7 @@
 1. [Mock Up for Functionality](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/07.-Mock-Up-For-Functionality)
 1. [ER Diagram](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/08.-ER-Diagram)
 1. [Class Diagrams](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/09.Class-Diagrams)
-1. [Development Plan](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/10.-Development-Plan)
+1. [Project Development Plan](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/10.-Project-Development-Plan)
 1. [Overview of Security Mechanism](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/11.-Overview-of-Security-Mechanism)
 1.  [How To Use Postman with JWT Token](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/12.-How-To-Use-Postman-with-JWT-Token)
 1. [How to Start Project in a Local Machine](https://github.com/CihangirOzmus/swe573-quizorus-web-api/wiki/13.-How-to-Start-Project-in-a-Local-Machine)
